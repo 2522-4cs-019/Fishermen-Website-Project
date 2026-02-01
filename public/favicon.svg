@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="ocean" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#3b82f6;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#1e3a8a;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+
+  <circle cx="32" cy="32" r="30" fill="url(#ocean)" stroke="white" stroke-width="2"/>
+
+  <path d="M 8 42 Q 20 54 32 42 T 56 42" fill="none" stroke="#60a5fa" stroke-width="4" stroke-linecap="round"/>
+
+  <path d="M 44 22 C 44 22, 28 14, 20 22 C 14 28, 12 30, 16 34 C 20 38, 36 34, 44 26 L 48 30 L 48 18 L 44 22 Z" fill="#ff7e33"/>
+  <circle cx="22" cy="24" r="1.5" fill="white"/>
+</svg>
